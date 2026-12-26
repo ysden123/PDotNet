@@ -59,7 +59,7 @@ public class ServiceWithExceptionTests
             string[]? result = await Task.WhenAll(taskList);
             Assert.That(result, Is.Not.Null);
         }
-        catch (Exception ex)
+        catch (Exception)
         {
             Assert.Fail("No exception must be thrown!");
         }
